@@ -79,4 +79,11 @@ public class SistemaImpl implements Sistema {
     public List<Carta> obtenerColeccion() {
         return new ArrayList<>(this.coleccion);
     }
+    
+    @Override
+    public void ordenarColeccion(List<Carta> cartas, EstrategiaOrden estrategia) {
+        if (estrategia != null && cartas != null) {
+            estrategia.ordenar(cartas);
+        }
+    }
 }

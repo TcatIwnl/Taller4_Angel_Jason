@@ -34,4 +34,11 @@ public interface Sistema {
      * * @return Una lista dinámica conteniendo los objetos de tipo Carta.
      */
     List<Carta> obtenerColeccion();
+    
+    /**
+     * Ordena la lista de cartas recibida utilizando una estrategia de ordenamiento específica.
+     * * @param cartas La lista de cartas a ordenar.
+     * @param estrategia La estrategia de ordenamiento que se desea aplicar.
+     */
+    void ordenarColeccion(List<Carta> cartas, EstrategiaOrden estrategia);
 }
