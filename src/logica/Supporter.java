@@ -31,4 +31,9 @@ public class Supporter extends Carta {
     public int accept(CartaVisitor visitor) {
         return visitor.visitar(this);
     }
+    
+    @Override
+    public String generarLineaArchivo() {
+        return getNombre() + ";" + getRareza() + ";" + getTipo() + ";" + efectosPorTurno;
+    }
 }

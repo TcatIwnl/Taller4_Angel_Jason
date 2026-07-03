@@ -77,4 +77,10 @@ public abstract class Carta {
      * @return El resultado entero de la operación ejecutada por el visitante.
      */
     public abstract int accept(CartaVisitor visitor);
+    
+    /**
+     * Genera la representación en texto de la carta con el formato requerido para el archivo.
+     * @return Una cadena de texto con los atributos separados por punto y coma.
+     */
+    public abstract String generarLineaArchivo();
 }

@@ -7,6 +7,9 @@ package logica;
 
 import java.io.File;
 import java.util.Scanner;
+import java.io.BufferedWriter;
+import java.io.FileWriter;
+import java.util.List;
 
 /**
  * Clase principal que actúa como punto de entrada de la aplicación.
@@ -62,6 +65,27 @@ public class Main {
 
         } catch (Exception e) {
             System.out.println("Error en la lectura del archivo de sobres.");
+        }
+    }
+    
+    /**
+     * Guarda la colección actual de cartas del sistema de vuelta en el archivo de texto.
+     * @param sistema La instancia del sistema que contiene las cartas.
+     * @param rutaArchivo La ruta del archivo de texto a escribir.
+     */
+    public static void guardarCartas(Sistema sistema, String rutaArchivo) {
+        try {
+            BufferedWriter escritor = new BufferedWriter(new FileWriter(rutaArchivo));
+            List<Carta> coleccion = sistema.obtenerColeccion();
+            
+            for (Carta carta : coleccion) {
+                escritor.write(carta.generarLineaArchivo());
+                escritor.newLine();
+            }
+            
+            escritor.close();
+        } catch (Exception e) {
+            System.out.println("Error al escribir en el archivo de sobres.");
         }
     }
 }
