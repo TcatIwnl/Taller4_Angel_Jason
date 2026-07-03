@@ -17,7 +17,7 @@ import java.util.List;
  */
 public class Main {
 
-    /**
+	/**
      * Método principal que arranca el programa.
      * @param args Argumentos de línea de comandos.
      */
@@ -25,7 +25,9 @@ public class Main {
         Sistema sistema = SistemaImpl.getInstancia();
         cargarCartas(sistema, "Sobres.txt");
         
-        System.out.println("Cartas cargadas exitosamente: " + sistema.obtenerColeccion().size());
+        // Levantar la Interfaz Gráfica
+        VentanaPrincipal ventana = new VentanaPrincipal(sistema);
+        ventana.setVisible(true);
     }
 
     /**

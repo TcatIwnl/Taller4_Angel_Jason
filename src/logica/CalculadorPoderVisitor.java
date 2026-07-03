@@ -21,7 +21,7 @@ public class CalculadorPoderVisitor implements CartaVisitor {
 
     @Override
     public int visitar(Supporter supporter) {
-        return supporter.getEfectosPorTurno() * 50;
+        return supporter.getEfectosPorTurno() * 50; 
     }
 
     @Override
