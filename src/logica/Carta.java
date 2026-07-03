@@ -70,4 +70,11 @@ public abstract class Carta {
     public void setTipo(String tipo) {
         this.tipo = tipo;
     }
+    
+    /**
+     * Método de aceptación que permite a un visitante procesar esta carta.
+     * * @param visitor El visitante que operará sobre la carta.
+     * @return El resultado entero de la operación ejecutada por el visitante.
+     */
+    public abstract int accept(CartaVisitor visitor);
 }

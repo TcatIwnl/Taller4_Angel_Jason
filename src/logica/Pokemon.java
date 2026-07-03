@@ -37,4 +37,9 @@ public class Pokemon extends Carta {
     public void setCantEnergias(int cantEnergias) {
         this.cantEnergias = cantEnergias;
     }
+    
+    @Override
+    public int accept(CartaVisitor visitor) {
+        return visitor.visitar(this);
+    }
 }

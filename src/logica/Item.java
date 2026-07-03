@@ -26,4 +26,9 @@ public class Item extends Carta {
     public void setBonificacion(int bonificacion) {
         this.bonificacion = bonificacion;
     }
+    
+    @Override
+    public int accept(CartaVisitor visitor) {
+        return visitor.visitar(this);
+    }
 }

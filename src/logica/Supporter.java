@@ -26,4 +26,9 @@ public class Supporter extends Carta {
     public void setEfectosPorTurno(int efectosPorTurno) {
         this.efectosPorTurno = efectosPorTurno;
     }
+    
+    @Override
+    public int accept(CartaVisitor visitor) {
+        return visitor.visitar(this);
+    }
 }

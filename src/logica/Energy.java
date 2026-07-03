@@ -26,4 +26,9 @@ public class Energy extends Carta {
     public void setElemento(String elemento) {
         this.elemento = elemento;
     }
+    
+    @Override
+    public int accept(CartaVisitor visitor) {
+        return visitor.visitar(this);
+    }
 }
