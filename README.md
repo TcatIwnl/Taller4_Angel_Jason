@@ -3,8 +3,8 @@
 Este repositorio contiene el código fuente del Taller 4, un proyecto desarrollado en Java con interfaz gráfica (GUI) para gestionar una colección de cartas de Pokémon TCG. 
 
 ## Autores
-- Ángel
-- Jason
+- Ángel Olivares
+- Jason Tapia
 
 ## Descripción del Proyecto
 El programa permite a los usuarios administrar sus cartas obtenidas en sobres, listarlas, ordenarlas y calcular sus puntuaciones de poder de forma automática. Toda la información se guarda y se lee desde el archivo `Sobres.txt` para asegurar que los cambios se mantengan guardados después de cerrar la aplicación.
