@@ -31,5 +31,5 @@ Para la arquitectura del software, se implementaron los siguientes patrones de d
 
 ## Documentación Adicional
 En la raíz de este repositorio se encuentran los siguientes archivos en PDF como parte de los entregables requeridos:
-- `Modelo_de_Dominio.pdf`: Abstracción conceptual del problema.
-- `Diagrama_de_Clases.pdf`: Arquitectura y relaciones técnicas del código implementado.
+- `MD_Taller_4.pdf`: Abstracción conceptual del problema.
+- `DC_Taller_4.pdf`: Arquitectura y relaciones técnicas del código implementado.
